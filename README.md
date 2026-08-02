@@ -2,6 +2,10 @@
 
 BrainByte Quiz App is a simple and responsive quiz application built using HTML, CSS, and JavaScript. It shows random questions from a question bank and displays the final score at the end of the quiz.
 
+## Live Demo
+
+[Play BrainByte Quiz](https://shreyadwivediii.github.io/Quiz_App/)
+
 ---
 
 ## Features
